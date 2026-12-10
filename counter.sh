@@ -1,0 +1,15 @@
+
+# Name: Warda
+# Batch: DevOps Engineering - Batch 2
+# Task: 9 Number Counter
+
+for i in {1..20}
+do
+    if [ $((i % 2)) -eq 0 ]
+    then
+        echo "$i is even"
+    else
+        echo "$i is odd"
+    fi
+done
+
